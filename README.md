@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi all, I'm PhantomCosmic35 ☕
 
-<!--
-**PhantomCosmic35/PhantomCosmic35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Currently learning Rust
 
-Here are some ideas to get you started:
+> Hi there! I'm an Android developer. Coding in C. Into 3D printing. Conversational Finnish. 🎧 🛰️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+
+- JavaScript, Scala, Python & SQL, PHP, HTML & CSS
+
+### About me
+
+- 🌱 Learning Lithuanian and Bulgarian
+- 🔭 Currently building a parser for an obscure format
+- 💬 Ask me about APIs
+
+### Right now
+
+- 📍 Around Heidelberg
+- 📚 Learning Lua and Bash
+
+_Feel free to reach out if something here resonates._
